@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Professional profile and resume of Pavan BK.">
+  <meta name="theme-color" content="#101b35">
+  <title>Pavan BK | Resume & Profile</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #f4f7ff;
+      --muted: #b9c4dc;
+      --panel: rgba(17, 29, 55, .78);
+      --panel-strong: rgba(12, 22, 44, .92);
+      --accent: #9b8cff;
+      --accent-2: #54d6c8;
+      --content: 900px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 42px 20px;
+      color: var(--ink);
+      font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(ellipse at 12% 8%, rgba(117, 92, 255, .34), transparent 34%),
+        radial-gradient(ellipse at 88% 24%, rgba(39, 196, 180, .22), transparent 30%),
+        linear-gradient(135deg, #10172e 0%, #172b49 52%, #102d39 100%);
+      background-attachment: fixed;
+    }
+    a { color: #b9e8ff; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+    a:hover { color: white; }
+    .shell { width: min(100%, var(--content)); margin: 0 auto; }
+    .topbar { display: flex; justify-content: flex-end; margin-bottom: 18px; }
+    .action {
+      border: 1px solid rgba(255,255,255,.2);
+      border-radius: 999px;
+      padding: 10px 17px;
+      color: white;
+      background: rgba(255,255,255,.09);
+      font: inherit;
+      cursor: pointer;
+      transition: transform .2s ease, background .2s ease;
+    }
+    .action:hover { transform: translateY(-2px); background: rgba(255,255,255,.16); }
+    main {
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,.14);
+      border-radius: 28px;
+      background: var(--panel);
+      box-shadow: 0 28px 90px rgba(0,0,0,.32);
+      backdrop-filter: blur(18px);
+    }
+    .hero {
+      padding: clamp(30px, 7vw, 66px);
+      background: linear-gradient(115deg, rgba(126,103,255,.2), rgba(70,211,196,.08));
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(2.8rem, 8vw, 5.4rem);
+      line-height: .98;
+      letter-spacing: -.065em;
+      font-weight: 760;
+    }
+    .role {
+      margin: 18px 0 0;
+      color: #d7e1f5;
+      font-size: clamp(1.05rem, 2.5vw, 1.35rem);
+      max-width: 650px;
+    }
+    .location { margin: 6px 0 0; color: var(--muted); }
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      margin-top: 28px;
+      color: var(--muted);
+      overflow-wrap: anywhere;
+    }
+    .contact a { color: #d8f5ff; }
+    .content { padding: 4px clamp(26px, 7vw, 66px) 54px; }
+    section { padding-top: 32px; }
+    h2 {
+      margin: 0 0 16px;
+      font-size: 1.35rem;
+      letter-spacing: -.025em;
+      color: white;
+    }
+    .entry {
+      padding: 20px 22px;
+      border-radius: 18px;
+      background: rgba(255,255,255,.065);
+    }
+    .entry h3 { margin: 0; font-size: 1.08rem; }
+    .entry p { margin: 5px 0 0; color: var(--muted); }
+    .date { color: #d5d1ff !important; font-weight: 600; }
+    .note {
+      margin: 26px 0 0;
+      color: #aebbd3;
+      font-size: .9rem;
+    }
+    footer {
+      padding: 22px;
+      text-align: center;
+      color: #aab7cf;
+      font-size: .88rem;
+    }
+    @media (max-width: 560px) {
+      body { padding: 16px 12px; }
+      main { border-radius: 20px; }
+      .contact { display: grid; gap: 8px; }
+    }
+    @media print {
+      :root { color-scheme: light; }
+      body { padding: 0; color: #172033; background: white; }
+      main { border: 0; border-radius: 0; box-shadow: none; background: white; }
+      .hero { padding: 30px 0 24px; background: white; }
+      h1, h2, .entry h3 { color: #111827; }
+      .role, .location, .entry p, .note, footer { color: #374151 !important; }
+      .content { padding: 0 0 20px; }
+      .entry { padding: 12px 0; background: white; }
+      a { color: #111827; }
+      .topbar, footer { display: none; }
+      section { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <div class="topbar">
+      <button class="action" type="button" onclick="window.print()" aria-label="Print or save this resume as PDF">Print / Save as PDF</button>
+    </div>
+    <main>
+      <header class="hero">
+        <h1>Pavan BK</h1>
+        <p class="role">Student profile · Vidhya Vardhaka Sangha First Grade College</p>
+        <p class="location">Karnataka, India</p>
+        <div class="contact" aria-label="Contact information">
+          <a href="mailto:pavankumarbk998@gmail.com">pavankumarbk998@gmail.com</a>
+          <a href="https://www.linkedin.com/in/pavan-bk-09530a2b0/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a>
+        </div>
+      </header>
+      <div class="content">
+        <section aria-labelledby="education-heading">
+          <h2 id="education-heading">Education</h2>
+          <article class="entry">
+            <h3>Vidhya Vardhaka Sangha First Grade College</h3>
+            <p class="date">2022–2024</p>
+          </article>
+        </section>
+        <p class="note">This profile currently includes only details present in the LinkedIn PDF provided. Additional qualifications, skills, projects, experience and achievements can be added once verified.</p>
+      </div>
+    </main>
+    <footer>© <span id="year">2026</span> Pavan BK</footer>
+  </div>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
